@@ -7,3 +7,4 @@ normalement si vous l utiliser c est que vous vous y connaisser deja vu que vous
 ./Crypto_Mania {rot} {argument}
 
 les espaces, les apostrophe et les chiffres ne sont pas modifier :)
+un compteur de caractere est aussi la bien qu'il n ai aucune utilité
